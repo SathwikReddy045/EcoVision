@@ -5,26 +5,26 @@ __pycache__/
 *.so
 .Python
 venv/
-env/
-ENV/
+#env/
+#ENV/
 *.egg-info/
 dist/
 build/
 *.egg
 
 # ML Models (large files)
-*.h5
-*.tflite
-*.pb
-*.ckpt
+#*.h5
+#*.tflite
+#*.pb
+#*.ckpt
 
 # Jupyter
 .ipynb_checkpoints/
 *.ipynb
 
 # Environment
-.env
-.env.local
+#.env
+#.env.local
 
 # IDEs
 .vscode/
@@ -54,3 +54,7 @@ Thumbs.db
 # Uploads
 uploads/
 temp/
+
+#Datasets
+datasets/
+DataSet/
